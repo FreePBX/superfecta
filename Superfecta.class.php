@@ -77,7 +77,7 @@ class Superfecta extends FreePBX_Helpers implements BMO {
 		return [
 			[
 				'type' => 'file',
-				'path' => __DIR__."/agi/superfecta.agi",
+				'path' => __DIR__."/agi-bin/superfecta.agi",
 				'perms' => 0755,
 			],
 		];

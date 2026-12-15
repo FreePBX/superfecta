@@ -16,11 +16,11 @@ if (! function_exists("outn")) {
 }
 
 // Set execute permissions for AGI script
-#@chmod(dirname(__FILE__) . '/agi/superfecta.agi', 0755);
+#@chmod(dirname(__FILE__) . '/agi-bin/superfecta.agi', 0755);
 try {
-	$fs->chmod(__DIR__.'/agi/superfecta.agi', 0755);
+	$fs->chmod(__DIR__.'/agi-bin/superfecta.agi', 0755);
 } catch (IOExceptionInterface $e) {
-	out(sprintf("Couldn't set permissions on %s please run fwconsole chown from the command line",__DIR__.'/agi/superfecta.agi'));
+	out(sprintf("Couldn't set permissions on %s please run fwconsole chown from the command line",__DIR__.'/agi-bin/superfecta.agi'));
 }
 
 global $db;
