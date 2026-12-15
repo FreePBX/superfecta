@@ -182,7 +182,7 @@ function superfecta_hookGet_config($engine) {
 
 					//https://github.com/POSSA/Caller-ID-Superfecta/issues/144
 					$ext->splice($context, $exten, 'did-cid-hook', new ext_setvar('CIDSFSCHEME', base64_encode($scheme)));
-					$ext->splice($context, $exten, 'did-cid-hook', new ext_agi(dirname(__FILE__) . '/agi/superfecta.agi'));
+					$ext->splice($context, $exten, 'did-cid-hook', new ext_agi('superfecta.agi'));
 					$ext->splice($context, $exten, 'did-cid-hook', new ext_setvar('CALLERID(name)', '${lookupcid}'));
 				}
 			}
